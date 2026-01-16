@@ -1,0 +1,4 @@
+getMass
+getId
+getSlug
+getScale
