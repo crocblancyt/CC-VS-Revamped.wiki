@@ -1,0 +1,17 @@
+getWorldspacePosition
+getShipyardPosition
+
+getWorldspaceAABB
+getShipyardAABB
+
+getTransformationMatrix
+
+shipyardToWorld.transformPosition
+shipyardToWorld.transformDirection
+worldToShipyard.transformPosition
+worldToShipyard.transformDirection
+
+getVelocity
+
+getComputerPosition
+getComputerFacing
