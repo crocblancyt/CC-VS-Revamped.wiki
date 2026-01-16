@@ -1,1 +1,2 @@
 - [Ship Rotation](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Rotation)
+- [Ship Info](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Info)
