@@ -1,3 +1,4 @@
 - [Ship Rotation](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Rotation)
 - [Ship Info](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Info)
 - [Ship Space](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Space)
+- [Others](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Others)
