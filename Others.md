@@ -7,7 +7,13 @@ world_pos : {
    x : number
    y : number
    z : number
-}*
+}
 
+shipyard_pos: {
+   x : number
+   y : number
+   z : number
+}
 
+change_of_mass : number
 ```
