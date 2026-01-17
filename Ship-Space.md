@@ -66,7 +66,7 @@ vel : {
 }
 ```
 
-### transformer matrix (4 x 4)
+### Transformer matrix (4 x 4)
 ```lua
 local matrix = ship.getTransformationMatrix()
 matrix[1 - 4][1 - 4] : number
