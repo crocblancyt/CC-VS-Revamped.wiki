@@ -1,6 +1,44 @@
 ## Welcome to the CC:VS Revamped wiki!
 
 - [Ship Info](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Info)
+```lua
+ship.getMass()
+ship.getId()
+ship.getSlug()
+ship.getScale()
+```
 - [Ship Space](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Space)
+```lua
+ship.shipyardToWorld.transformPosition()
+ship.shipyardToWorld.transformDirection()
+ship.worldToShipyard.transformPosition()
+ship.worldToShipyard.transformDirection()
+ship.getWorldspacePosition()
+ship.getShipyardPosition()
+ship.getShipyardAABB()
+ship.getShipyardAABB()
+ship.getVelocity()
+ship.getRotationMatrix()
+ship.getTransformationMatrix()
+ship.getComputerPosition()
+ship.getComputerFacing()
+```
 - [Ship Rotation](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Rotation)
+```lua
+ship.getRoll()
+ship.getYaw()
+ship.getPitch()
+ship.getEulerXYZ()
+ship.getEulerZYX()
+ship.getEulerZXY()
+ship.getEulerYXZ()
+ship.getQuaternion()
+ship.getRotationMatrix()
+ship.getTransformationMatrix()
+ship.getOmega()
+ship.getShipyardOmega()
+```
 - [Others](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Others)
+```lua
+ship.pullBlockChanges()
+```
