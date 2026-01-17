@@ -5,7 +5,6 @@ ship.shipyardToWorld.transformDirection(vector) -> vector
 ship.worldToShipyard.transformPosition(vector) -> vector
 ship.worldToShipyard.transformDirection(vector) -> vector
 ```
-### Examples
 ```lua
 -- example : x direction of the ship in the world
 local x = vector.new(1,0,0)
