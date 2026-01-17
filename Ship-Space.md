@@ -66,10 +66,14 @@ vel : {
 }
 ```
 
-### Transformer matrix (4 x 4)
+### Transformer Matrix (4 x 4)
 ```lua
-local matrix = ship.getTransformationMatrix()
-matrix[1 - 4][1 - 4] : number
+local mat = ship.getRotationMatrix()
+local mat = ship.getTransformationMatrix()
+-- they return the same values : 
+-- 4 x 4 transformation matrices (shipyard -> world translation & rotation)
+
+mat[1 - 4][1 - 4] : number
 ```
 
 ### Computer position & direction
