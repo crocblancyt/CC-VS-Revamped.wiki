@@ -1,5 +1,4 @@
 ## Transforming positions & direction :
-### Methods
 ```lua
 ship.shipyardToWorld.transformPosition(vector) -> vector
 ship.shipyardToWorld.transformDirection(vector) -> vector
