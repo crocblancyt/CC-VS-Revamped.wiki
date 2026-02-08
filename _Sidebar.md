@@ -3,3 +3,4 @@
 - [Ship Space](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Space)
 - [Ship Rotation](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Rotation)
 - [Others](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Others)
+- [Quaternions](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Quaternions)
