@@ -42,3 +42,17 @@ ship.getShipyardOmega()
 ```lua
 ship.pullBlockChanges()
 ```
+- [Quaternions](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Quaternions)
+```lua
+quaternion.new()
+quaternion.fromAxisAngle()
+quaternion.fromVectors()
+quaternion.fromMatrix()
+q:length()
+q:normalize()
+q:conjugate()
+q:inverse()
+q:transformVector()
+q:toAxisAngle()
+q:toMatrix()
+```
