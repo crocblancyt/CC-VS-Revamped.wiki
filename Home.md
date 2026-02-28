@@ -1,4 +1,5 @@
 ## Welcome to the CC:VS Revamped wiki!
+P.S, the wiki will be updated to fit the newest build
 
 - [Ship Info](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Info)
 ```lua
