@@ -42,6 +42,7 @@ ship.getShipyardOmega()
 - [Others](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Others)
 ```lua
 ship.pullBlockChanges()
+os.pullEvent("physics_ticks")
 ```
 - [Quaternions](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Quaternions)
 ```lua
