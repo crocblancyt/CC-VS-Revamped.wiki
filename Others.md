@@ -18,7 +18,7 @@ shipyard_pos: {
 change_of_mass : number
 ```
 
-receiving physics ticks
+### receiving physics ticks:
 ```lua
 local event, physShip, ms = os.pullEvent("physics_ticks")
 
