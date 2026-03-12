@@ -23,7 +23,7 @@ change_of_mass : number
 local event, physShip, ms = os.pullEvent("physics_ticks")
 
 physShip : PhysShipAPI
-ms : time in milliseconds
+ms : number --time in milliseconds
 ```
 
 ## PhysShipAPI
