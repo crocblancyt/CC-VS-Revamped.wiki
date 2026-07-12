@@ -4,3 +4,4 @@
 - [Ship Rotation](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Ship-Rotation)
 - [Others](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Others)
 - [Quaternions](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Quaternions)
+- [VS Core](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Command%E2%80%90sided-API)
