@@ -60,6 +60,7 @@ q:toMatrix()
 ```
 
 - [VS Core](https://github.com/crocblancyt/CC-VS-Revamped/wiki/Command%E2%80%90sided-API)
+```lua
 vscore.isCommand()
 vscore.getAllShips()
 vscore.getShipManagingBlockPos()
@@ -71,3 +72,4 @@ vscore.renameShip()
 vscore.scaleShip()
 vscore.createShip()
 vscore.deleteShip()
+```
